@@ -1,0 +1,37 @@
+# --- Entorno virtual ---
+venv/
+env/
+.venv/
+
+# --- Archivos de caché de Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.pkl
+
+# --- Carpetas y archivos temporales ---
+*.tmp
+*.temp
+
+# --- Configuración de IDEs / Editores ---
+
+# VSCode
+.vscode/
+
+# PyCharm
+.idea/
+
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+
+# --- Archivos del sistema operativo ---
+.DS_Store
+Thumbs.db
+
+# --- Dependencias descargadas (si usas pip freeze puedes recrearlas) ---
+*.egg-info/
+dist/
+build/
